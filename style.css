@@ -1,0 +1,338 @@
+/* Reset de base */html {
+    scroll-behavior: smooth;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #ffffff;      /* blanc pur */
+}
+
+/* Conteneur central */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #eee;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+    padding: 15px 0;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    color: #2e7d32;                 /* vert nature/bio */
+}
+
+.slogan {
+    font-size: 1rem;
+    color: #555;
+    font-style: italic;
+}
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #2e7d32;
+}
+
+/* Hero / Accueil */
+.hero {
+    background-image: url('https://thumbs.dreamstime.com/b/oak-tree-branches-green-leaves-blue-sky-bright-sun-light-background-summer-sunny-day-nature-landscape-sunlight-lush-147477443.jpg');  /* image:0 - change l'URL si tu préfères une autre */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 220px 0 140px;          /* espace en haut pour header fixe + beau rendu */
+    text-align: center;
+    position: relative;
+    min-height: 70vh;                /* hauteur minimale pour bien voir l'image */
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(46, 125, 50, 0.30);  /* vert bio semi-transparent - ajuste 0.30 si trop foncé */
+    z-index: 1;
+}
+
+.hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 25px;
+    color: white;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.5);  /* ombre pour lisibilité */
+}
+
+.hero p {
+    font-size: 1.35rem;
+    max-width: 800px;
+    margin: 0 auto 45px;
+    color: #f8fff8;  /* vert très clair */
+}
+
+.btn {
+    display: inline-block;
+    background-color: white;
+    color: #2e7d32;
+    padding: 16px 40px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #e8f5e9;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}/* Sections générales */
+.section {
+    padding: 100px 0;
+    background-color: #ffffff;
+}
+
+.section h2 {
+    font-size: 2.5rem;
+    color: #1b5e20;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.intro {
+    text-align: center;
+    font-size: 1.3rem;
+    color: #555;
+    max-width: 800px;
+    margin: 0 auto 60px;
+}
+
+/* Services */
+.services {
+    background-color: #f8fff8;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.service-card {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+}
+
+.icon {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    color: #2e7d32;
+}
+
+.service-card h3 {
+    font-size: 1.5rem;
+    color: #1b5e20;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #666;
+}
+
+/* Équipe */
+.equipe .team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.team-member {
+    text-align: center;
+}
+
+.photo {
+    width: 140px;
+    height: 140px;
+    background: #e8f5e9;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+    color: #2e7d32;
+}
+
+.team-member h3 {
+    font-size: 1.4rem;
+    color: #1b5e20;
+}
+
+.role {
+    font-style: italic;
+    color: #777;
+    margin: 8px 0;
+}
+
+/* Contact */
+.contact {
+    background-color: #f8fff8;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.contact-form button {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.infos {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 1.1rem;
+}header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #eee;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    text-align: left;
+}
+
+.logo h1 {
+    font-size: 1.9rem;
+    color: #2e7d32;
+    margin: 0;
+    line-height: 1;
+}
+
+.logo .slogan {
+    font-size: 0.95rem;
+    color: #555;
+    font-style: italic;
+    margin: 4px 0 0;
+    line-height: 1;
+}
+
+.main-nav a {
+    margin-left: 28px;
+    text-decoration: none;
+    color: #444;
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: color 0.3s;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: #2e7d32;
+}.hero {
+    padding-top: 180px;   /* ← augmente un peu si besoin */
+    /* le reste reste pareil */
+}/* Bouton WhatsApp flottant - en bas à DROITE */
+.whatsapp-float {
+    position: fixed;
+    width: 64px;
+    height: 64px;
+    bottom: 30px;          /* distance du bas */
+    right: 30px;           /* distance de la droite ← c'est ici que ça change */
+    background-color: #25D366;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    animation: pulse 2.2s infinite ease-in-out;   /* pulsation activée */
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.15);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}
+
+.whatsapp-float img {
+    width: 42px;
+    height: 42px;
+}
+
+/* Animation pulsation (ring + scale) */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+    }
+    70% {
+        transform: scale(1.10);
+        box-shadow: 0 0 0 20px rgba(37, 211, 102, 0);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    }
+}
